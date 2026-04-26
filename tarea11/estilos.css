@@ -1,0 +1,119 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- ESTILOS EJERCICIO 1: NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* --- ESTILOS EJERCICIO 3: HERO SECTION --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    background-color: #f4f7f6;
+}
+
+.hero-content {
+    flex: 2; /* El texto ocupa el doble que la imagen */
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.placeholder-img {
+    width: 100%;
+    height: 300px;
+    background-color: #ddd;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    border: 2px dashed #bbb;
+}
+
+/* --- ESTILOS EJERCICIO 2: GALERÍA --- */
+.gallery {
+    display: flex;
+    flex-wrap: wrap; /* Clave para el ajuste automático */
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 5%;
+}
+
+.card {
+    flex: 0 1 200px; /* Ancho fijo inicial de 200px */
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Botones */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+.btn-main { background: #00d4ff; color: white; font-size: 1.1rem; }
+.btn-card { background: #333; color: white; margin-top: 15px; }
+
+/* RESPONSIVE: CAMBIO DE DIRECCIÓN (Actividad asignada) */
+@media (max-width: 768px) {
+    .navbar, .hero {
+        flex-direction: column; /* De horizontal a vertical */
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+    
+    .nav-links {
+        margin-top: 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
